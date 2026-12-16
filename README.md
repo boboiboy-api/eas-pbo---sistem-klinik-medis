@@ -3,7 +3,7 @@
 Aplikasi berbasis Python dengan paradigma **Object-Oriented Programming (OOP)** untuk mengelola alur operasional klinik medis, mulai dari pendaftaran pasien (Pasien Umum & Pasien BPJS), manajemen antrian, pemeriksaan dokter, pengelolaan stok obat apotek, hingga pencetakan struk biaya berobat dan laporan pendapatan klinik secara otomatis.
 
 ## Anggota Kelompok
-1. **Ahmad Fikri Ramadhani Irawan (Rama)** — `1492500009`
+1. **Ahmad Fikri Ramadhani Irawan** — `1492500009`
 2. **Haycal Reffi Arvansyah** — `1492500011`
 3. **Defa Akbar Wijaya** — `1492500004`
 
